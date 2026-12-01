@@ -1,0 +1,22 @@
+# Core Data Manipulation & Numerical Computing
+numpy
+pandas
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Statistics & Machine Learning
+scipy
+statsmodels
+scikit-learn
+
+# File & Database I/O
+openpyxl
+sqlalchemy
+requests
+
+# Interactive Notebooks
+jupyterlab
+ipykernel
