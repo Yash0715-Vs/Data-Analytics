@@ -52,13 +52,13 @@ Each order appears once under its recorded status. One order can contain several
 
 ### All eight order statuses and cancellation coverage
 
-![Order counts, item counts, recorded product value and cancellation coverage by status](delivery-outcomes.png)
+
 
 The delivered bars use each column total. The seven smaller statuses use a separate scale for readability. Order shares use all 99,441 orders. Created orders have no recorded product value.
 
 ## Delivered sales and cancellations
 
-![Delivered product value R$13,221,498.11 and canceled product value R$95,235.27](product-value.png)
+
 
 **Canceled orders contained R$95,235.27 in recorded product value**, excluding freight. This measures potential sales associated with cancellations. The dataset cannot establish how much money the business actually lost.
 
@@ -85,7 +85,7 @@ Among 112,635 items with recorded order approval:
 | 🔴 Canceled | 542 | 0.48% |
 | **Total approved items** | **112,635** | **100%** |
 
-![Of 112,635 items with recorded approval, 112,093 had no cancellation and 542 were canceled.](approved-items.png)
+
 
 All 542 recorded canceled items belonged to orders with an approval timestamp. They represented **0.48% of 112,635 items with recorded approval**. Of the 112,093 without a cancellation, 110,182 were delivered and 1,911 had other statuses. A further 15 delivered items lacked an approval timestamp, bringing total delivered items to 110,197.
 
